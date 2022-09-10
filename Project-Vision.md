@@ -1,5 +1,5 @@
 # Current Goals
--
+- UML diagrams 
 
 ## Future Goals
 -
