@@ -1,10 +1,12 @@
 # Current Goals
-- UML diagrams 
+- UML diagrams for database
+- Develop Classes
 
 
 
 ## Future Goals
--
+- Build database
+- Create GUI
 
 
 
