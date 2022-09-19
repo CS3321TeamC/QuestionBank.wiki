@@ -11,7 +11,7 @@ Welcome to the QuestionBank wiki!
 - Could have picture upload questions
 - Coding Language: using Java
 
-## Initial design
+## Initial design (business rules)
 - factor pattern, façade pattern, chain of responsibility pattern
 - database functionality -- query questions
     - could also implement an actual database; might be too complex
