@@ -5,10 +5,9 @@
 
 ## Gui
 
-## Use Case Model
+## Sequence Diagrams
 ### Use Case Model
 ![Use Case Model](images/UseCaseModel.png "Use Case Diagram")
-## Sequence Diagrams
 ### Use Case 1
 ![Use Case 1](images/ "Use Case 1")
 ### Use Case 2
