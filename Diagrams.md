@@ -13,7 +13,7 @@
 ### Use Case 2
 ![Use Case 2](images/UseCase2.png "Use Case 2")
 ### Use Case 3
-![Use Case 3](images/UseCase3.png "Use Case 3")
+![UseCase3](https://user-images.githubusercontent.com/98442060/197650867-85333750-35cb-469c-8299-9d35c1a1fda9.png)
 ### Use Case 4
 ![Use Case 4](images/UseCase4.png "Use Case 4")
 ### Use Case 5
