@@ -13,11 +13,11 @@
 ### Use Case 2
 ![Use Case 2](images/UseCase2.png "Use Case 2")
 ### Use Case 3
-![UseCase3](https://user-images.githubusercontent.com/98442060/197651602-559908ea-1e91-4131-9558-656f9546de45.png)
+![UseCase3](images/UseCase3.png "Use Case 3")
 ### Use Case 4
 ![Use Case 4](images/UseCase4.png "Use Case 4")
 ### Use Case 5
-![UseCase5](https://user-images.githubusercontent.com/98442060/197652706-754386ae-286e-4f25-92d8-4f8581d83e3a.png)
+![UseCase5](images/UseCase5.png "Use Case 5")
 ### Use Case 6
 ![Use Case 6](images/UseCase6.png "Use Case 6")
 ### Use Case 7
@@ -27,7 +27,7 @@
 ### Use Case 9
 ![Use Case 9](images/UseCase9.png "Use Case 9")
 ### Use Case 10
-![UseCase10](https://user-images.githubusercontent.com/98442060/197655067-a300b9d8-2e82-443e-86d2-0876bb9e85e1.png)
+![UseCase10](images/UseCase10.png "Use Case 10")
 ### Use Case 11
 ![Use Case 11](images/UseCase11.png "Use Case 11")
 ### Use Case 12
