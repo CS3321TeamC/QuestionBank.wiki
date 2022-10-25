@@ -27,7 +27,7 @@
 ### Use Case 9
 ![Use Case 9](images/UseCase9.png "Use Case 9")
 ### Use Case 10
-![Use Case 10](images/UseCase10.png "Use Case 10")
+![UseCase10](https://user-images.githubusercontent.com/98442060/197655067-a300b9d8-2e82-443e-86d2-0876bb9e85e1.png)
 ### Use Case 11
 ![Use Case 11](images/UseCase11.png "Use Case 11")
 ### Use Case 12
