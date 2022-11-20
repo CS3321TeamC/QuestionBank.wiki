@@ -3,7 +3,8 @@
 
 ## Database
 
-## Gui
+## Domain Model
+![Domain Model](images/DomainModel.png "Domain Model")
 
 ## Sequence Diagrams
 ### Use Case Model
