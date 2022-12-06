@@ -1,14 +1,19 @@
 # Current Goals
-- UML diagrams for database
-- Develop Classes
+- Clean project
+- Find bugs
+- Write more tests
+- Improve documentation
 
 
 
 ## Future Goals
 - Build database
-- Create GUI
+- Improve GUI
+- Customize GUI
 
 
 
 ### Completed Goals
--
+- Base Diagrams
+- Base Tests
+- Initial GUI
